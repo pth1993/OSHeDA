@@ -1,0 +1,393 @@
+{
+    "Wikipedia_Image_BT_TEXT_BB_5": {
+        "src_dir": "datasets/Wikipedia/L5/T_Image_BT_L5.mat",
+        "tgt_dir": "datasets/Wikipedia/L5/S_TEXT_BB_L5.mat",
+        "unk_idx": 5,
+        "n_labels": 6,
+        "lamda": 0.5
+    },
+    "Wikipedia_TEXT_BB_Image_BT_5": {
+        "src_dir": "datasets/Wikipedia/L5/T_TEXT_BB_L5.mat",
+        "tgt_dir": "datasets/Wikipedia/L5/S_Image_BT_L5.mat",
+        "unk_idx": 5,
+        "n_labels": 6,
+        "lamda": 0.5
+    },
+    "OfficeCaltech_amazon_DeCAF6_Caltech10_SURF_L10_3": {
+        "src_dir": "datasets/OfficeCaltech/randsource_amazon_DeCAF6.mat",
+        "tgt_dir": "datasets/OfficeCaltech/randtarget_Caltech10_SURF_L10.mat",
+        "unk_idx": 5,
+        "n_labels": 6,
+        "lamda": 0.4794144556267155
+    },
+    "OfficeCaltech_amazon_SURF_L10_Caltech10_DeCAF6_3": {
+        "src_dir": "datasets/OfficeCaltech/randsource_amazon_SURF_L10.mat",
+        "tgt_dir": "datasets/OfficeCaltech/randtarget_Caltech10_DeCAF6.mat",
+        "unk_idx": 5,
+        "n_labels": 6,
+        "lamda": 0.4794144556267155
+    },
+    "OfficeCaltech_amazon_DeCAF6_webcam_SURF_L10_3": {
+        "src_dir": "datasets/OfficeCaltech/randsource_amazon_DeCAF6.mat",
+        "tgt_dir": "datasets/OfficeCaltech/randtarget_webcam_SURF_L10.mat",
+        "unk_idx": 5,
+        "n_labels": 6,
+        "lamda": 0.5471698113207547
+    },
+    "OfficeCaltech_amazon_SURF_L10_webcam_DeCAF6_3": {
+        "src_dir": "datasets/OfficeCaltech/randsource_amazon_SURF_L10.mat",
+        "tgt_dir": "datasets/OfficeCaltech/randtarget_webcam_DeCAF6.mat",
+        "unk_idx": 5,
+        "n_labels": 6,
+        "lamda": 0.5471698113207547
+    },
+    "OfficeCaltech_amazon_DeCAF6_dslr_SURF_L10_3": {
+        "src_dir": "datasets/OfficeCaltech/randsource_amazon_DeCAF6.mat",
+        "tgt_dir": "datasets/OfficeCaltech/randtarget_dslr_SURF_L10.mat",
+        "unk_idx": 5,
+        "n_labels": 6,
+        "lamda": 0.5826771653543307
+    },
+    "OfficeCaltech_amazon_SURF_L10_dslr_DeCAF6_3": {
+        "src_dir": "datasets/OfficeCaltech/randsource_amazon_SURF_L10.mat",
+        "tgt_dir": "datasets/OfficeCaltech/randtarget_dslr_DeCAF6.mat",
+        "unk_idx": 5,
+        "n_labels": 6,
+        "lamda": 0.5826771653543307
+    },
+    "OfficeCaltech_Caltech10_DeCAF6_amazon_SURF_L10_3": {
+        "src_dir": "datasets/OfficeCaltech/randsource_Caltech10_DeCAF6.mat",
+        "tgt_dir": "datasets/OfficeCaltech/randtarget_amazon_SURF_L10.mat",
+        "unk_idx": 5,
+        "n_labels": 6,
+        "lamda": 0.5129310344827587
+    },
+    "OfficeCaltech_Caltech10_SURF_L10_amazon_DeCAF6_3": {
+        "src_dir": "datasets/OfficeCaltech/randsource_Caltech10_SURF_L10.mat",
+        "tgt_dir": "datasets/OfficeCaltech/randtarget_amazon_DeCAF6.mat",
+        "unk_idx": 5,
+        "n_labels": 6,
+        "lamda": 0.5129310344827587
+    },
+    "OfficeCaltech_Caltech10_DeCAF6_webcam_SURF_L10_3": {
+        "src_dir": "datasets/OfficeCaltech/randsource_Caltech10_DeCAF6.mat",
+        "tgt_dir": "datasets/OfficeCaltech/randtarget_webcam_SURF_L10.mat",
+        "unk_idx": 5,
+        "n_labels": 6,
+        "lamda": 0.5471698113207547
+    },
+    "OfficeCaltech_Caltech10_SURF_L10_webcam_DeCAF6_3": {
+        "src_dir": "datasets/OfficeCaltech/randsource_Caltech10_SURF_L10.mat",
+        "tgt_dir": "datasets/OfficeCaltech/randtarget_webcam_DeCAF6.mat",
+        "unk_idx": 5,
+        "n_labels": 6,
+        "lamda": 0.5471698113207547
+    },
+    "OfficeCaltech_Caltech10_DeCAF6_dslr_SURF_L10_3": {
+        "src_dir": "datasets/OfficeCaltech/randsource_Caltech10_DeCAF6.mat",
+        "tgt_dir": "datasets/OfficeCaltech/randtarget_dslr_SURF_L10.mat",
+        "unk_idx": 5,
+        "n_labels": 6,
+        "lamda": 0.5826771653543307
+    },
+    "OfficeCaltech_Caltech10_SURF_L10_dslr_DeCAF6_3": {
+        "src_dir": "datasets/OfficeCaltech/randsource_Caltech10_SURF_L10.mat",
+        "tgt_dir": "datasets/OfficeCaltech/randtarget_dslr_DeCAF6.mat",
+        "unk_idx": 5,
+        "n_labels": 6,
+        "lamda": 0.5826771653543307
+    },
+    "OfficeCaltech_webcam_DeCAF6_amazon_SURF_L10_3": {
+        "src_dir": "datasets/OfficeCaltech/randsource_webcam_DeCAF6.mat",
+        "tgt_dir": "datasets/OfficeCaltech/randtarget_amazon_SURF_L10.mat",
+        "unk_idx": 5,
+        "n_labels": 6,
+        "lamda": 0.5129310344827587
+    },
+    "OfficeCaltech_webcam_SURF_L10_amazon_DeCAF6_3": {
+        "src_dir": "datasets/OfficeCaltech/randsource_webcam_SURF_L10.mat",
+        "tgt_dir": "datasets/OfficeCaltech/randtarget_amazon_DeCAF6.mat",
+        "unk_idx": 5,
+        "n_labels": 6,
+        "lamda": 0.5129310344827587
+    },
+    "OfficeCaltech_webcam_DeCAF6_Caltech10_SURF_L10_3": {
+        "src_dir": "datasets/OfficeCaltech/randsource_webcam_DeCAF6.mat",
+        "tgt_dir": "datasets/OfficeCaltech/randtarget_Caltech10_SURF_L10.mat",
+        "unk_idx": 5,
+        "n_labels": 6,
+        "lamda": 0.4794144556267155
+    },
+    "OfficeCaltech_webcam_SURF_L10_Caltech10_DeCAF6_3": {
+        "src_dir": "datasets/OfficeCaltech/randsource_webcam_SURF_L10.mat",
+        "tgt_dir": "datasets/OfficeCaltech/randtarget_Caltech10_DeCAF6.mat",
+        "unk_idx": 5,
+        "n_labels": 6,
+        "lamda": 0.4794144556267155
+    },
+    "OfficeCaltech_webcam_DeCAF6_dslr_SURF_L10_3": {
+        "src_dir": "datasets/OfficeCaltech/randsource_webcam_DeCAF6.mat",
+        "tgt_dir": "datasets/OfficeCaltech/randtarget_dslr_SURF_L10.mat",
+        "unk_idx": 5,
+        "n_labels": 6,
+        "lamda": 0.5826771653543307
+    },
+    "OfficeCaltech_webcam_SURF_L10_dslr_DeCAF6_3": {
+        "src_dir": "datasets/OfficeCaltech/randsource_webcam_SURF_L10.mat",
+        "tgt_dir": "datasets/OfficeCaltech/randtarget_dslr_DeCAF6.mat",
+        "unk_idx": 5,
+        "n_labels": 6,
+        "lamda": 0.5826771653543307
+    },
+    "NUSIMAGE_nustag_hist_imagenet_decaf_3": {
+        "src_dir": "datasets/NUSIMAGE/nustag_hist.mat",
+        "tgt_dir": "datasets/NUSIMAGE/imagenet_decaf.mat",
+        "unk_idx": 4,
+        "n_labels": 5,
+        "lamda": 0.5
+    },
+    "MRT_english_tfidf_spanish_tfidf_20": {
+        "src_dir": "datasets/MRT/english_tfidf.mat",
+        "tgt_dir": "datasets/MRT/spanish_tfidf.mat",
+        "unk_idx": 3,
+        "n_labels": 4,
+        "lamda": 0.5
+    },
+    "MRT_french_tfidf_spanish_tfidf_20": {
+        "src_dir": "datasets/MRT/french_tfidf.mat",
+        "tgt_dir": "datasets/MRT/spanish_tfidf.mat",
+        "unk_idx": 3,
+        "n_labels": 4,
+        "lamda": 0.5
+    },
+    "MRT_german_tfidf_spanish_tfidf_20": {
+        "src_dir": "datasets/MRT/german_tfidf.mat",
+        "tgt_dir": "datasets/MRT/spanish_tfidf.mat",
+        "unk_idx": 3,
+        "n_labels": 4,
+        "lamda": 0.5
+    },
+    "MRT_italian_tfidf_spanish_tfidf_20": {
+        "src_dir": "datasets/MRT/italian_tfidf.mat",
+        "tgt_dir": "datasets/MRT/spanish_tfidf.mat",
+        "unk_idx": 3,
+        "n_labels": 4,
+        "lamda": 0.5
+    },
+    "ImageCLEF_b_r_c_v_3": {
+        "src_dir": "datasets/ImageCLEF/brcvs.mat",
+        "tgt_dir": "datasets/ImageCLEF/brcvt.mat",
+        "unk_idx": 6,
+        "n_labels": 7,
+        "lamda": 0.5088652482269503
+    },
+    "ImageCLEF_b_v_c_r_3": {
+        "src_dir": "datasets/ImageCLEF/bvcrs.mat",
+        "tgt_dir": "datasets/ImageCLEF/bvcrt.mat",
+        "unk_idx": 6,
+        "n_labels": 7,
+        "lamda": 0.49113475177304966
+    },
+    "ImageCLEF_b_r_i_v_3": {
+        "src_dir": "datasets/ImageCLEF/brivs.mat",
+        "tgt_dir": "datasets/ImageCLEF/brivt.mat",
+        "unk_idx": 6,
+        "n_labels": 7,
+        "lamda": 0.5106382978723404
+    },
+    "ImageCLEF_b_v_i_r_3": {
+        "src_dir": "datasets/ImageCLEF/bvirs.mat",
+        "tgt_dir": "datasets/ImageCLEF/bvirt.mat",
+        "unk_idx": 6,
+        "n_labels": 7,
+        "lamda": 0.5212765957446809
+    },
+    "ImageCLEF_b_r_p_v_3": {
+        "src_dir": "datasets/ImageCLEF/brpvs.mat",
+        "tgt_dir": "datasets/ImageCLEF/brpvt.mat",
+        "unk_idx": 6,
+        "n_labels": 7,
+        "lamda": 0.5
+    },
+    "ImageCLEF_b_v_p_r_3": {
+        "src_dir": "datasets/ImageCLEF/bvprs.mat",
+        "tgt_dir": "datasets/ImageCLEF/bvprt.mat",
+        "unk_idx": 6,
+        "n_labels": 7,
+        "lamda": 0.49113475177304966
+    },
+    "ImageCLEF_c_r_b_v_3": {
+        "src_dir": "datasets/ImageCLEF/crbvs.mat",
+        "tgt_dir": "datasets/ImageCLEF/crbvt.mat",
+        "unk_idx": 6,
+        "n_labels": 7,
+        "lamda": 0.5053191489361702
+    },
+    "ImageCLEF_c_v_b_r_3": {
+        "src_dir": "datasets/ImageCLEF/cvbrs.mat",
+        "tgt_dir": "datasets/ImageCLEF/cvbrt.mat",
+        "unk_idx": 6,
+        "n_labels": 7,
+        "lamda": 0.5124113475177305
+    },
+    "ImageCLEF_c_r_i_v_3": {
+        "src_dir": "datasets/ImageCLEF/crivs.mat",
+        "tgt_dir": "datasets/ImageCLEF/crivt.mat",
+        "unk_idx": 6,
+        "n_labels": 7,
+        "lamda": 0.5106382978723404
+    },
+    "ImageCLEF_c_v_i_r_3": {
+        "src_dir": "datasets/ImageCLEF/cvirs.mat",
+        "tgt_dir": "datasets/ImageCLEF/cvirt.mat",
+        "unk_idx": 6,
+        "n_labels": 7,
+        "lamda": 0.5212765957446809
+    },
+    "ImageCLEF_c_r_p_v_3": {
+        "src_dir": "datasets/ImageCLEF/crpvs.mat",
+        "tgt_dir": "datasets/ImageCLEF/crpvt.mat",
+        "unk_idx": 6,
+        "n_labels": 7,
+        "lamda": 0.5
+    },
+    "ImageCLEF_c_v_p_r_3": {
+        "src_dir": "datasets/ImageCLEF/cvprs.mat",
+        "tgt_dir": "datasets/ImageCLEF/cvprt.mat",
+        "unk_idx": 6,
+        "n_labels": 7,
+        "lamda": 0.49113475177304966
+    },
+    "ImageCLEF_i_r_b_v_3": {
+        "src_dir": "datasets/ImageCLEF/irbvs.mat",
+        "tgt_dir": "datasets/ImageCLEF/irbvt.mat",
+        "unk_idx": 6,
+        "n_labels": 7,
+        "lamda": 0.5053191489361702
+    },
+    "ImageCLEF_i_v_b_r_3": {
+        "src_dir": "datasets/ImageCLEF/ivbrs.mat",
+        "tgt_dir": "datasets/ImageCLEF/ivbrt.mat",
+        "unk_idx": 6,
+        "n_labels": 7,
+        "lamda": 0.5124113475177305
+    },
+    "ImageCLEF_i_r_c_v_3": {
+        "src_dir": "datasets/ImageCLEF/ircvs.mat",
+        "tgt_dir": "datasets/ImageCLEF/ircvt.mat",
+        "unk_idx": 6,
+        "n_labels": 7,
+        "lamda": 0.5088652482269503
+    },
+    "ImageCLEF_i_v_c_r_3": {
+        "src_dir": "datasets/ImageCLEF/ivcrs.mat",
+        "tgt_dir": "datasets/ImageCLEF/ivcrt.mat",
+        "unk_idx": 6,
+        "n_labels": 7,
+        "lamda": 0.49113475177304966
+    },
+    "ImageCLEF_i_r_p_v_3": {
+        "src_dir": "datasets/ImageCLEF/irpvs.mat",
+        "tgt_dir": "datasets/ImageCLEF/irpvt.mat",
+        "unk_idx": 6,
+        "n_labels": 7,
+        "lamda": 0.5
+    },
+    "ImageCLEF_i_v_p_r_3": {
+        "src_dir": "datasets/ImageCLEF/ivprs.mat",
+        "tgt_dir": "datasets/ImageCLEF/ivprt.mat",
+        "unk_idx": 6,
+        "n_labels": 7,
+        "lamda": 0.49113475177304966
+    },
+    "ImageCLEF_p_r_b_v_3": {
+        "src_dir": "datasets/ImageCLEF/prbvs.mat",
+        "tgt_dir": "datasets/ImageCLEF/prbvt.mat",
+        "unk_idx": 6,
+        "n_labels": 7,
+        "lamda": 0.5053191489361702
+    },
+    "ImageCLEF_p_v_b_r_3": {
+        "src_dir": "datasets/ImageCLEF/pvbrs.mat",
+        "tgt_dir": "datasets/ImageCLEF/pvbrt.mat",
+        "unk_idx": 6,
+        "n_labels": 7,
+        "lamda": 0.5124113475177305
+    },
+    "ImageCLEF_p_r_c_v_3": {
+        "src_dir": "datasets/ImageCLEF/prcvs.mat",
+        "tgt_dir": "datasets/ImageCLEF/prcvt.mat",
+        "unk_idx": 6,
+        "n_labels": 7,
+        "lamda": 0.5088652482269503
+    },
+    "ImageCLEF_p_v_c_r_3": {
+        "src_dir": "datasets/ImageCLEF/pvcrs.mat",
+        "tgt_dir": "datasets/ImageCLEF/pvcrt.mat",
+        "unk_idx": 6,
+        "n_labels": 7,
+        "lamda": 0.49113475177304966
+    },
+    "ImageCLEF_p_r_i_v_3": {
+        "src_dir": "datasets/ImageCLEF/privs.mat",
+        "tgt_dir": "datasets/ImageCLEF/privt.mat",
+        "unk_idx": 6,
+        "n_labels": 7,
+        "lamda": 0.5106382978723404
+    },
+    "ImageCLEF_p_v_i_r_3": {
+        "src_dir": "datasets/ImageCLEF/pvirs.mat",
+        "tgt_dir": "datasets/ImageCLEF/pvirt.mat",
+        "unk_idx": 6,
+        "n_labels": 7,
+        "lamda": 0.5212765957446809
+    },
+    "BT_Source8_50_CIFAR8_101_1": {
+        "src_dir": "datasets/BT/Data_random_L1/Source8_50_L1.mat",
+        "tgt_dir": "datasets/BT/Data_random_L1/CIFAR8_101_L1.mat",
+        "unk_idx": 4,
+        "n_labels": 5,
+        "lamda": 0.5
+    },
+    "BT_Source8_101_CIFAR8_50_1": {
+        "src_dir": "datasets/BT/Data_random_L1/Source8_101_L1.mat",
+        "tgt_dir": "datasets/BT/Data_random_L1/CIFAR8_50_L1.mat",
+        "unk_idx": 4,
+        "n_labels": 5,
+        "lamda": 0.5
+    },
+    "BT_Source8_50_CIFAR8_101_3": {
+        "src_dir": "datasets/BT/Data_random_L3/Source8_50_L3.mat",
+        "tgt_dir": "datasets/BT/Data_random_L3/CIFAR8_101_L3.mat",
+        "unk_idx": 4,
+        "n_labels": 5,
+        "lamda": 0.5
+    },
+    "BT_Source8_101_CIFAR8_50_3": {
+        "src_dir": "datasets/BT/Data_random_L3/Source8_101_L3.mat",
+        "tgt_dir": "datasets/BT/Data_random_L3/CIFAR8_50_L3.mat",
+        "unk_idx": 4,
+        "n_labels": 5,
+        "lamda": 0.5
+    },
+    "BT_Source8_50_CIFAR8_101_5": {
+        "src_dir": "datasets/BT/Data_random_L5/Source8_50_L5.mat",
+        "tgt_dir": "datasets/BT/Data_random_L5/CIFAR8_101_L5.mat",
+        "unk_idx": 4,
+        "n_labels": 5,
+        "lamda": 0.5
+    },
+    "BT_Source8_101_CIFAR8_50_5": {
+        "src_dir": "datasets/BT/Data_random_L5/Source8_101_L5.mat",
+        "tgt_dir": "datasets/BT/Data_random_L5/CIFAR8_50_L5.mat",
+        "unk_idx": 4,
+        "n_labels": 5,
+        "lamda": 0.5
+    },
+    "PTBXL_ECG_signal_ECG_image_20": {
+        "data_dir": "datasets/ptb-xl",
+        "unk_idx": 4,
+        "n_labels": 5,
+        "lamda": 0.13081269013472405
+    }
+}
